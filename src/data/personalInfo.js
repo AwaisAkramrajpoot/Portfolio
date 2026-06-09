@@ -1,20 +1,20 @@
 export const personalInfo = {
-    name: "Hassan Murtaza",
-    firstName: "Hassan",
-    lastName: "Murtaza",
+    name: "Awais Akram",
+    firstName: "Awais",
+    lastName: "Akram",
     title: "Full Stack Developer | Backend-Focused",
     tagline: "I have 2+ years of experience as a Full Stack Developer. My focus is on delivering high-quality solutions through clean and maintainable code. In my previous experience, I have worked with service-based companies.",
     availability: "Available for opportunities",
     // image: "/favicon.png",
-    image: "/HassanMurtaza02.png",
-    resume: "/Hassan Murtaza (Full Stack Dev).pdf",
+    image: "/port_image1.png",
+    resume: "/Awais Akram (Full Stack Developer) (1).pdf",
 
     contact: {
-        email: "hassanmurtaza.dev@gmail.com",
-        phone: "+92 309 0001571",
+        email: "awais.esoftbay@gmail.com",
+        phone: "+92 321 8294095",
         location: "Lahore, Pakistan",
-        github: "https://github.com/hassanmurtaza1998",
-        linkedin: "https://www.linkedin.com/in/hassan-murtaza-dev",
+        github: "https://github.com/AwaisAkramrajpoot",
+        linkedin: "https://www.linkedin.com/in/awais-akram-37b6ab318/",
     },
 
     about: {

@@ -32,6 +32,7 @@ const ContactModal = ({ isOpen, onClose }) => {
   }, [isOpen, onClose]);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (!isOpen) setPhoneCopied(false);
   }, [isOpen]);
 
@@ -60,18 +61,18 @@ const ContactModal = ({ isOpen, onClose }) => {
       label: "Phone",
       value: personalInfo.contact.phone,
       copyable: true,
-    },
+    }, 
     {
       icon: <GithubOutlined className="text-xl text-sky-400" />,
       label: "GitHub",
-      value: "github.com/hassanmurtaza1998",
+      value: "https://github.com/AwaisAkramrajpoot",
       href: normalizeUrl(personalInfo.contact.github),
       external: true,
     },
     {
       icon: <LinkedinOutlined className="text-xl text-sky-400" />,
       label: "LinkedIn",
-      value: "linkedin.com/in/hassan-murtaza-dev",
+      value: "https://www.linkedin.com/in/awais-akram-37b6ab318/",
       href: normalizeUrl(personalInfo.contact.linkedin),
       external: true,
     },
