@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import {
   ApiOutlined,
   ThunderboltOutlined,
@@ -8,6 +9,8 @@ import {
 } from "@ant-design/icons";
 import SectionHeader from "../ui/SectionHeader";
 import SkillCard from "../ui/SkillCard";
+import MotionReveal from "../ui/MotionReveal";
+import { fadeUp, staggerContainer } from "../../utils/motionVariants";
 import { expertise } from "../../data/expertise";
 
 const iconMap = {
@@ -29,15 +32,16 @@ const Expertise = () => {
           description="Specialized skills and technologies I leverage to build exceptional solutions"
         />
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <MotionReveal
+          variants={staggerContainer}
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
           {expertise.map((skill) => (
-            <SkillCard
-              key={skill.id}
-              skill={skill}
-              icon={iconMap[skill.iconName]}
-            />
+            <motion.div key={skill.id} variants={fadeUp}>
+              <SkillCard skill={skill} icon={iconMap[skill.iconName]} />
+            </motion.div>
           ))}
-        </div>
+        </MotionReveal>
       </div>
     </section>
   );

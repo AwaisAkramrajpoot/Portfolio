@@ -3,11 +3,12 @@ export const personalInfo = {
     firstName: "Awais",
     lastName: "Akram",
     title: "Full Stack Developer | Backend-Focused",
-    tagline: "I have 2+ years of experience as a Full Stack Developer. My focus is on delivering high-quality solutions through clean and maintainable code. In my previous experience, I have worked with service-based companies.",
+    tagline:
+        "Full Stack Developer with 2+ years of hands-on experience. I build reliable web apps end to end clean APIs, solid databases, and interfaces that stay maintainable in production.",
     availability: "Available for opportunities",
     // image: "/favicon.png",
     image: "/port_image1.png",
-    resume: "/Awais Akram (Full Stack Developer) (1).pdf",
+    resume: "/Awaiss_Akram_FullStack_Developer_Resume.pdf",
 
     contact: {
         email: "awais.esoftbay@gmail.com",
@@ -18,24 +19,26 @@ export const personalInfo = {
     },
 
     about: {
-        intro: "I'm a Full Stack Developer with strong expertise in Node.js, Express.js, MongoDB, and React, building secure, scalable, and production-ready applications. I have experience across e-commerce, real estate, ERP, AI/EdTech, healthtech, and telecom domains, with a focus on system architecture, API development, microservices, cloud deployments (AWS/Azure), RBAC, real-time features, and third-party integrations, including payment gateways and OpenAI services.",
-        // focus: "My work spans e-commerce marketplaces (Bud Bazzar, Plainfield Lumber), luxury real estate (Brixone Spaces), ERP & operations platforms (Moshlay Printing), AI analytics and EdTech SaaS (Rankk, Winco AI), healthtech (Medaibility, Patterdale Peds), and telecom (BySim) owning architecture, API design, cloud deployment on AWS & Azure, real-time features, RBAC, and third-party integrations including payments and OpenAI.",
+        intro:
+            "I'm Awais, a Full Stack Developer based in Lahore. Over the last 2+ years I've worked mostly on real client products SaaS tools, admin panels, and business platforms handling both the frontend and the backend. Day to day that means React and Next.js on the UI side, and Node.js, NestJS, or FastAPI on the server, with PostgreSQL, MongoDB, or Supabase underneath.",
+        focus:
+            "Lately I've been deep in products like SceneWeaver, EntryKode, ClearJourney, TutorScene, XtremeHR, Rankk, SprintFlow, and Snap Archive. Across those projects I've owned features from auth and payments to AI/LLM integrations, real-time updates, and AWS deployments. I care less about buzzwords and more about shipping something stable that the team can keep building on.",
     },
 
     values: [
-        "Clean, maintainable, and well-documented code",
-        "Test-driven development & comprehensive testing",
-        "Performance optimization & scalability focus",
-        "Security-first approach in all implementations",
+        "Write code the next developer can understand",
+        "Ship carefully — test what matters before it hits production",
+        "Keep APIs and databases fast as the product grows",
+        "Treat security and access control as part of the feature, not an afterthought",
     ],
 
     professionalSkills: [
-        "Project Management",
-        "Team Leadership",
-        "Agile Methodology",
-        "Technical Documentation",
-        "Code Review",
-        "Problem Solving",
+        "Client communication",
+        "Requirement breakdown",
+        "Agile / sprint delivery",
+        "Technical documentation",
+        "Code reviews",
+        "Debugging & problem solving",
     ],
 
     stats: [

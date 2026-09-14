@@ -8,6 +8,86 @@
   }
 
   body {
-    @apply bg-[#0a0f1e] text-white antialiased;
+    @apply bg-[#0a0f1e] text-white antialiased font-sans;
+    font-optical-sizing: auto;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Outfit", "DM Sans", ui-sans-serif, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  /* Ant Design layout can clip IntersectionObservers — keep scroll working */
+  .ant-layout,
+  .ant-layout-content {
+    overflow: visible !important;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fade-in 0.25s ease-out both;
+  }
+
+  .animate-modal-in {
+    animation: modal-in 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .animate-card-in {
+    animation: card-in 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-fade-in,
+  .animate-modal-in,
+  .animate-card-in,
+  .animate-ping,
+  .animate-pulse {
+    animation: none !important;
+  }
+
+  .group:hover .group-hover\:scale-105,
+  .group-hover\:scale-105,
+  .group-hover\:scale-110 {
+    transform: none !important;
   }
 }

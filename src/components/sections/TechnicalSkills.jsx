@@ -1,7 +1,12 @@
+import { motion, useReducedMotion } from "framer-motion";
 import SectionHeader from "../ui/SectionHeader";
+import MotionReveal from "../ui/MotionReveal";
+import { fadeUp, staggerContainer } from "../../utils/motionVariants";
 import { technicalSkills } from "../../data/technicalSkills";
 
 const TechnicalSkills = () => {
+  const reduceMotion = useReducedMotion();
+
   return (
     <section id="skills" className="py-16 sm:py-24 md:py-32 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto">
@@ -11,11 +16,20 @@ const TechnicalSkills = () => {
           description="Technologies and tools I use to build scalable, production-ready applications"
         />
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        <MotionReveal
+          variants={staggerContainer}
+          className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"
+        >
           {technicalSkills.map((group) => (
-            <div
+            <motion.div
               key={group.id}
-              className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-5 sm:p-6 hover:border-sky-500/30 hover:shadow-xl hover:shadow-sky-500/10 transition-all"
+              variants={fadeUp}
+              whileHover={
+                reduceMotion
+                  ? undefined
+                  : { y: -6, borderColor: "rgba(56,189,248,0.35)" }
+              }
+              className="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-5 sm:p-6 hover:shadow-xl hover:shadow-sky-500/10 transition-shadow"
             >
               <h3 className="text-lg sm:text-xl font-bold mb-4 text-white">
                 {group.category}
@@ -30,9 +44,9 @@ const TechnicalSkills = () => {
                   </span>
                 ))}
               </div>
-            </div>
+            </motion.div>
           ))}
-        </div>
+        </MotionReveal>
       </div>
     </section>
   );

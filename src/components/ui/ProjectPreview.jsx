@@ -73,11 +73,12 @@ const ProjectPreview = ({ url, name, projectId = 1, previewImage }) => {
   }, [projectId]);
 
   useEffect(() => {
-    if (isVisible) {
-      setAttempt(0);
-      setLoading(true);
-      setError(false);
-    }
+    if (!isVisible) return;
+    // Reset attempt chain when a new URL becomes visible
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setAttempt(0);
+    setLoading(true);
+    setError(false);
   }, [isVisible, url]);
 
   const handleImageLoad = () => {
@@ -128,7 +129,7 @@ const ProjectPreview = ({ url, name, projectId = 1, previewImage }) => {
         <div className="w-full h-full flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-sky-500/10 via-[#0d1428] to-blue-600/10 px-4">
           <GlobalOutlined className="text-3xl text-sky-400" />
           <span className="text-xs text-gray-300 text-center">{hostname}</span>
-          <span className="text-[10px] text-gray-500">Click card to visit</span>
+          <span className="text-[10px] text-gray-500">Open for details</span>
         </div>
       )}
 
@@ -153,7 +154,7 @@ const ProjectPreview = ({ url, name, projectId = 1, previewImage }) => {
 
       <div className="absolute inset-0 z-10 bg-sky-500/0 group-hover:bg-sky-500/15 transition-colors duration-300 flex items-center justify-center pointer-events-none">
         <span className="opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300 bg-sky-500/90 text-white text-xs font-semibold px-3 py-1.5 rounded-full shadow-lg">
-          Visit Site →
+          View details →
         </span>
       </div>
     </div>
